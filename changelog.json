@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-20T21:22:52Z",
+  "versions": [
+    {
+      "versionName": "1.1.6",
+      "versionCode": 8,
+      "date": "2026-12-20",
+      "entries": [
+        {
+          "id": "v1_1_6_release",
+          "category": "improvement",
+          "title": {
+            "es": "Actualización de mantenimiento",
+            "en": "Maintenance update",
+            "pt": "Atualização de manutenção"
+          },
+          "description": {
+            "es": "Mejoras de estabilidad y rendimiento en DEAD TRAP v1.1.6.",
+            "en": "Stability and performance improvements in DEAD TRAP v1.1.6.",
+            "pt": "Melhorias de estabilidade e desempenho em DEAD TRAP v1.1.6."
+          }
+        }
+      ]
+    },
+    {
+      "versionName": "1.1.5",
+      "versionCode": 7,
+      "date": "2026-12-19",
+      "entries": [
+        {
+          "id": "v1_1_5_snow_physics",
+          "category": "visual",
+          "title": {
+            "es": "Nieve realista y optimizada",
+            "en": "Realistic, optimized snowfall",
+            "pt": "Neve realista e otimizada"
+          },
+          "description": {
+            "es": "El lobby ahora cuenta con tres capas de nieve con profundidad, cristales giratorios y ráfagas suaves de viento diseñadas para mantener un rendimiento fluido.",
+            "en": "The lobby now features three depth layers of snow with rotating crystals and smooth wind gusts tuned for steady performance.",
+            "pt": "O lobby agora conta com três camadas de neve com profundidade, cristais giratórios e rajadas suaves de vento ajustadas para manter um desempenho fluido."
+          }
+        },
+        {
+          "id": "v1_1_5_launcher_winter",
+          "category": "visual",
+          "title": {
+            "es": "Ambientación invernal en la entrada",
+            "en": "Winter atmosphere at launch",
+            "pt": "Clima de inverno na abertura"
+          },
+          "description": {
+            "es": "La pantalla inicial incorpora aurora ártica, nevada animada y siluetas de pinos iluminados durante la temporada de diciembre.",
+            "en": "The launch screen adds arctic aurora glow, animated snowfall, and lit pine silhouettes during the December season.",
+            "pt": "A tela inicial ganha aurora ártica, neve animada e silhuetas de pinheiros iluminados durante a temporada de dezembro."
+          }
+        },
+        {
+          "id": "v1_1_5_auth_forest",
+          "category": "visual",
+          "title": {
+            "es": "Bosque nevado en inicio de sesión",
+            "en": "Snowy forest on sign-in",
+            "pt": "Floresta nevada no login"
+          },
+          "description": {
+            "es": "La pantalla de inicio de sesión se viste con arbolitos animados, luces cálidas, luna invernal y gorro de nieve con acebo.",
+            "en": "The sign-in screen welcomes players with swaying pine trees, warm lights, a winter moon, and a frosted card cap with holly.",
+            "pt": "A tela de login recebe pinheiros animados, luzes quentes, lua de inverno e topo nevado com azevinho."
+          }
+        },
+        {
+          "id": "v1_1_5_update_detection",
+          "category": "improvement",
+          "title": {
+            "es": "Detección de actualizaciones más rápida",
+            "en": "Faster update detection",
+            "pt": "Detecção de atualizações mais rápida"
+          },
+          "description": {
+            "es": "Ahora el juego comprueba nuevas versiones al abrir y con mayor frecuencia al volver al primer plano, mostrando avisos más claros.",
+            "en": "The game now checks for new versions on launch and more frequently when resuming, with clearer status messages.",
+            "pt": "O jogo agora verifica novas versões ao abrir e com mais frequência ao retornar, exibindo avisos mais claros."
+          }
+        }
+      ]
+    },
+    {
+      "versionName": "1.1.4",
+      "versionCode": 6,
+      "date": "2026-12-19",
+      "entries": [
+        {
+          "id": "v1_1_4_winter_event",
+          "category": "event",
+          "title": {
+            "es": "Evento temporal de nieve",
+            "en": "Seasonal snow event",
+            "pt": "Evento sazonal de neve"
+          },
+          "description": {
+            "es": "Durante todo diciembre el lobby se transforma con decoración invernal, luces navideñas y nieve animada. El 1 de enero vuelve automáticamente al diseño original.",
+            "en": "Throughout December the lobby transforms with winter decor, holiday lights, and falling snow. On January 1 it automatically restores the original look.",
+            "pt": "Durante todo dezembro o lobby se transforma com decoração de inverno, luzes natalinas e neve animada. Em 1º de janeiro o visual original retorna automaticamente."
+          }
+        },
+        {
+          "id": "v1_1_4_christmas_skins",
+          "category": "skin",
+          "title": {
+            "es": "Nuevas skins navideñas",
+            "en": "New Christmas skins",
+            "pt": "Novas skins de Natal"
+          },
+          "description": {
+            "es": "Se añadieron 5 skins festivas con efectos propios en la tienda para celebrar la temporada de invierno.",
+            "en": "Added 5 festive skins with custom effects in the shop to celebrate the winter season.",
+            "pt": "Foram adicionadas 5 skins festivas com efeitos próprios na loja para celebrar a temporada de inverno."
+          }
+        },
+        {
+          "id": "v1_1_4_manual_update_btn",
+          "category": "feature",
+          "title": {
+            "es": "Botón para buscar actualizaciones",
+            "en": "Check for updates button",
+            "pt": "Botão para buscar atualizações"
+          },
+          "description": {
+            "es": "Ahora puedes comprobar manualmente si hay una nueva versión desde el lobby, ajustes o esta pantalla de novedades.",
+            "en": "You can now manually check for a new version right from the lobby, settings, or this updates screen.",
+            "pt": "Agora você pode verificar manualmente se há uma nova versão pelo lobby, configurações ou nesta tela de novidades."
+          }
+        }
+      ]
+    },
+    {
+      "versionName": "1.1.0",
+      "versionCode": 2,
+      "date": "2026-12-10",
+      "entries": [
+        {
+          "id": "v1_1_0_worlds",
+          "category": "feature",
+          "title": {
+            "es": "5 mundos y 50 episodios",
+            "en": "5 worlds and 50 episodes",
+            "pt": "5 mundos e 50 episódios"
+          },
+          "description": {
+            "es": "Supera trampas dinámicas a lo largo de 5 mundos con dificultad progresiva y recompensas por episodio.",
+            "en": "Outsmart dynamic traps across 5 worlds with escalating challenge and per-episode rewards.",
+            "pt": "Supere armadilhas dinâmicas em 5 mundos com dificuldade progressiva e recompensas por episódio."
+          }
+        },
+        {
+          "id": "v1_1_0_ranking_cloud",
+          "category": "feature",
+          "title": {
+            "es": "Ranking global, nube y co-op",
+            "en": "Global ranking, cloud save, and co-op",
+            "pt": "Ranking global, nuvem e co-op"
+          },
+          "description": {
+            "es": "Compite en la clasificación mundial en vivo, guarda tu progreso en la nube y juega en modo cooperativo o invitado.",
+            "en": "Compete on the live global leaderboard, back up your progress in the cloud, and play co-op or as a guest.",
+            "pt": "Dispute o ranking global ao vivo, salve seu progresso na nuvem e jogue em modo cooperativo ou convidado."
+          }
+        },
+        {
+          "id": "v1_1_0_skins_abilities",
+          "category": "skin",
+          "title": {
+            "es": "Tienda de skins y habilidades",
+            "en": "Skins and abilities shop",
+            "pt": "Loja de skins e habilidades"
+          },
+          "description": {
+            "es": "Personaliza tu personaje con aspectos únicos, escudos y habilidades especiales desbloqueables.",
+            "en": "Customize your character with unique outfits, shields, and unlockable special abilities.",
+            "pt": "Personalize seu personagem com visuais únicos, escudos e habilidades especiais desbloqueáveis."
+          }
+        }
+      ]
+    }
+  ]
+}
