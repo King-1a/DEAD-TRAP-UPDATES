@@ -1,7 +1,28 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T15:01:17Z",
+  "updatedAt": "2026-12-21T17:05:03Z",
   "versions": [
+    {
+      "versionName": "1.1.14",
+      "versionCode": 16,
+      "date": "2026-12-21",
+      "entries": [
+        {
+          "id": "v1_1_14_release",
+          "category": "improvement",
+          "title": {
+            "es": "Actualización de mantenimiento",
+            "en": "Maintenance update",
+            "pt": "Atualização de manutenção"
+          },
+          "description": {
+            "es": "Mejoras de estabilidad y rendimiento en DEAD TRAP v1.1.14.",
+            "en": "Stability and performance improvements in DEAD TRAP v1.1.14.",
+            "pt": "Melhorias de estabilidade e desempenho em DEAD TRAP v1.1.14."
+          }
+        }
+      ]
+    },
     {
       "versionName": "1.1.13",
       "versionCode": 15,
