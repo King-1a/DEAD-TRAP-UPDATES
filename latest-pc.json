@@ -1,0 +1,20 @@
+{
+  "platform": "windows",
+  "versionName": "1.1.16",
+  "versionCode": 18,
+  "androidVersionName": "1.1.16",
+  "tag": "pc-v1.1.16",
+  "installerName": "DEAD-TRAP-Setup.exe",
+  "downloadUrl": "https://github.com/King-1a/DEAD-TRAP-UPDATES/releases/download/pc-v1.1.16/DEAD-TRAP-Setup.exe",
+  "sha256": "de8bcbdb1049cecea3b570e1e1386ea8f8aed8dc65adceb86d00d3992d07b624",
+  "sizeBytes": 77012306,
+  "portableName": "DEAD-TRAP-Windows-Portable.zip",
+  "portableDownloadUrl": "https://github.com/King-1a/DEAD-TRAP-UPDATES/releases/download/pc-v1.1.16/DEAD-TRAP-Windows-Portable.zip",
+  "portableSha256": "6e89916025316edb731b722bfdca0c437b5ec3914aa4559dc89094ea90f632c3",
+  "portableSizeBytes": 87237650,
+  "authenticodeSigned": false,
+  "mandatory": false,
+  "minSupportedVersionCode": 1,
+  "releaseNotes": "Mejoras de estabilidad y rendimiento en DEAD TRAP v1.1.16.",
+  "publishedAt": "2026-12-22T18:56:45Z"
+}
