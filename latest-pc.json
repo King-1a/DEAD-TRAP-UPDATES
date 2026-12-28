@@ -6,15 +6,15 @@
   "tag": "pc-v1.1.27",
   "installerName": "DEAD-TRAP-Setup.exe",
   "downloadUrl": "https://github.com/King-1a/DEAD-TRAP-UPDATES/releases/download/pc-v1.1.27/DEAD-TRAP-Setup.exe",
-  "sha256": "fd2bc5a285303fdce2adaf7d6b1767c52f4bcc66cf9079b310eecf2a0971b088",
-  "sizeBytes": 77032729,
+  "sha256": "0df422f70f7f9ae5838869bed89e29b1f48cf04c64ff4fdbb4c488b949ccdf3b",
+  "sizeBytes": 77033159,
   "portableName": "DEAD-TRAP-Windows-Portable.zip",
   "portableDownloadUrl": "https://github.com/King-1a/DEAD-TRAP-UPDATES/releases/download/pc-v1.1.27/DEAD-TRAP-Windows-Portable.zip",
-  "portableSha256": "11d3b88574914aae827256c9f43ab7b56255d4265f8b44acdbfd1c1b8aa46d81",
-  "portableSizeBytes": 87259427,
+  "portableSha256": "ab312df92e576c5fb259be5cab870bb4411ce61f0a36a41c315f2af104c17074",
+  "portableSizeBytes": 87259459,
   "authenticodeSigned": false,
   "mandatory": false,
   "minSupportedVersionCode": 1,
   "releaseNotes": "Mejoras de estabilidad y rendimiento en DEAD TRAP v1.1.27.",
-  "publishedAt": "2026-12-28T03:05:08Z"
+  "publishedAt": "2026-12-28T03:36:50Z"
 }
