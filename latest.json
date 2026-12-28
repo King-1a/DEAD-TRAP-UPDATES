@@ -1,12 +1,12 @@
 {
   "packageName": "com.aistudio.deadtrap.xkqrmz",
-  "versionName": "1.1.22",
-  "versionCode": 24,
-  "downloadUrl": "https://github.com/King-1a/DEAD-TRAP-UPDATES/releases/download/v1.1.22/dead-trap-v1.1.22.apk",
-  "sha256": "3bb47107b84c3f3f5e84ef153f21ebf5932f191d690053759e2314b5e1f032d0",
+  "versionName": "1.1.23",
+  "versionCode": 25,
+  "downloadUrl": "https://github.com/King-1a/DEAD-TRAP-UPDATES/releases/download/v1.1.23/dead-trap-v1.1.23.apk",
+  "sha256": "99592a9edf59f69f37c4f03f495b80378a16588c1fc8d762eeb35474f0a8b317",
   "sizeBytes": 25631394,
-  "releaseNotes": "Mejoras de estabilidad y rendimiento en DEAD TRAP v1.1.22.",
+  "releaseNotes": "Mejoras de estabilidad y rendimiento en DEAD TRAP v1.1.23.",
   "mandatory": false,
   "minSupportedVersionCode": 1,
-  "publishedAt": "2026-12-22T21:09:37Z"
+  "publishedAt": "2026-12-28T00:03:03Z"
 }
