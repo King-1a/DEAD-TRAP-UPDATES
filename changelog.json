@@ -1,7 +1,28 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T19:10:21Z",
+  "updatedAt": "2026-12-30T04:29:04Z",
   "versions": [
+    {
+      "versionName": "1.1.29",
+      "versionCode": 31,
+      "date": "2026-12-30",
+      "entries": [
+        {
+          "id": "v1_1_29_release",
+          "category": "improvement",
+          "title": {
+            "es": "Novedades v1.1.29",
+            "en": "What's new in v1.1.29",
+            "pt": "Novidades v1.1.29"
+          },
+          "description": {
+            "es": "Control total con mando en menús, tienda, ajustes, pausa y muerte; nueva animación del portal en PC (\"EPISODIO COMPLETADO · SIGUIENTE EPISODIO\"); selector de mundos en Ajustes, habilidad de skin en partida, barra de controles y accesos rápidos.",
+            "en": "Control total con mando en menús, tienda, ajustes, pausa y muerte; nueva animación del portal en PC (\"EPISODIO COMPLETADO · SIGUIENTE EPISODIO\"); selector de mundos en Ajustes, habilidad de skin en partida, barra de controles y accesos rápidos.",
+            "pt": "Control total con mando en menús, tienda, ajustes, pausa y muerte; nueva animación del portal en PC (\"EPISODIO COMPLETADO · SIGUIENTE EPISODIO\"); selector de mundos en Ajustes, habilidad de skin en partida, barra de controles y accesos rápidos."
+          }
+        }
+      ]
+    },
     {
       "versionName": "1.1.28",
       "versionCode": 30,
