@@ -1,12 +1,12 @@
 {
   "packageName": "com.aistudio.deadtrap.xkqrmz",
-  "versionName": "1.1.28",
-  "versionCode": 30,
-  "downloadUrl": "https://github.com/King-1a/DEAD-TRAP-UPDATES/releases/download/v1.1.28/dead-trap-v1.1.28.apk",
-  "sha256": "bfb81b8f0c70e5167c960162802199b0e2d9b6ffbfe1152e0e0c4deb4aa3456b",
+  "versionName": "1.1.29",
+  "versionCode": 31,
+  "downloadUrl": "https://github.com/King-1a/DEAD-TRAP-UPDATES/releases/download/v1.1.29/dead-trap-v1.1.29.apk",
+  "sha256": "57b944fd36f7ec93a21e71c1cdffc555536355f4f6181ae32d82f43a2c0aaf48",
   "sizeBytes": 25664162,
-  "releaseNotes": "Mejoras de estabilidad y rendimiento en DEAD TRAP v1.1.28.",
+  "releaseNotes": "Control total con mando en menús, tienda, ajustes, pausa y muerte; nueva animación del portal en PC (\"EPISODIO COMPLETADO · SIGUIENTE EPISODIO\"); selector de mundos en Ajustes, habilidad de skin en partida, barra de controles y accesos rápidos.",
   "mandatory": false,
   "minSupportedVersionCode": 1,
-  "publishedAt": "2026-12-29T19:10:21Z"
+  "publishedAt": "2026-12-30T04:29:04Z"
 }
